@@ -185,7 +185,7 @@ http://rlkglaw.com/*        https://www.rlkglaw.com/:splat    301!
 /michael-bargar.html /mike-bargar.html 301
 /elizabeth-a-childers.html /elizabeth-childers.html 301
 /william-d-matthews.html /our-team.html 301
-/shawn-j-eisenberg.html /shawn-eisenberg.html 301
+/shawn-j-eisenberg.html /our-team.html 301
 /caitlyn-m-powers.html /caitlyn-powers.html 301
 
 # [NEW] Clean URL versions (without .html) for old slugs
@@ -197,7 +197,7 @@ http://rlkglaw.com/*        https://www.rlkglaw.com/:splat    301!
 /michael-bargar /mike-bargar.html 301
 /elizabeth-a-childers /elizabeth-childers.html 301
 /william-d-matthews /our-team.html 301
-/shawn-j-eisenberg /shawn-eisenberg.html 301
+/shawn-j-eisenberg /our-team.html 301
 /caitlyn-m-powers /caitlyn-powers.html 301
 
 # [NEW] Former attorney
@@ -261,7 +261,8 @@ http://rlkglaw.com/*        https://www.rlkglaw.com/:splat    301!
 /mike-bargar                /mike-bargar.html      301!
 /ceci-christy               /ceci-christy.html     301!
 /william-matthews /our-team.html 301!
-/shawn-eisenberg            /shawn-eisenberg.html  301!
+/shawn-eisenberg /our-team.html 301!
+/shawn-eisenberg.html /our-team.html 301!
 /elizabeth-childers         /elizabeth-childers.html 301!
 /caitlyn-powers             /caitlyn-powers.html   301!
 
@@ -278,6 +279,7 @@ http://rlkglaw.com/*        https://www.rlkglaw.com/:splat    301!
 /blog/chapter-7-vs-chapter-13-georgia /blog/chapter-7-vs-chapter-13-georgia.html 301
 /blog/georgia-bankruptcy-means-test /blog/georgia-bankruptcy-means-test.html 301
 /blog/subchapter-v-eligibility-7-5-million /blog/subchapter-v-eligibility-7-5-million.html 301
+/blog/georgia-new-laws-january-2027 /blog/georgia-new-laws-january-2027.html 301
 /index.html / 301!
 
 # Catch-all: extensionless URL -> .html (non-forced, so existing files are served directly)
